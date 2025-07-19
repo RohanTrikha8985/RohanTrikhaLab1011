@@ -8,4 +8,19 @@
     <string name="rtnr">RTNR</string>
     <!-- TODO: Remove or change this placeholder text -->
     <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="rohan_trikha_n01608985">Rohan Trikha N01608985</string>
+    <string name="download_image">Download Image</string>
+    <string name="please_select_an_image">Please select an image</string>
+    <string name="error">"Error: "</string>
+    <string name="select_image">Select Image</string>
+    <string name="nature">Nature</string>
+    <string name="lizard">Lizard</string>
+    <string name="phone">Phone</string>
+    <string name="house">House</string>
+    <string name="bird">Bird</string>
+    <string name="Tree"><![CDATA[https://images.ctfassets.net/hrltx12pl8hq/28ECAQiPJZ78hxatLTa7Ts/2f695d869736ae3b0de3e56ceaca3958/free-nature-images.jpg?fit=fill&w=1200&h=630]]></string>
+    <string name="Reptile">https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL2dldHR5aW1hZ2VzLTIwNzY5MTM3NzYuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo4Mjh9fX0=</string>
+    <string name="Device">https://images-na.ssl-images-amazon.com/images/I/71l5BknFltL.jpg</string>
+    <string name="Home">https://www.livehome3d.com/assets/img/articles/design-house/how-to-design-a-house.jpg</string>
+    <string name="Animal">https://images.squarespace-cdn.com/content/v1/55408447e4b0543265612fa6/1714545057173-E751CV4CI6HB9EYOTB20/Blue+Bird.jpg</string>
 </resources>
