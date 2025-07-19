@@ -10,9 +10,10 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/game_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.RohanLab1011">
+        android:theme="@style/Theme.App.Starting">
         <activity
             android:name=".TrikhaActivity1011"
+            android:theme="@style/Theme.App.Starting"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />

@@ -5,13 +5,25 @@ import android.os.Bundle;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.fragment.app.Fragment;
 import com.google.android.material.bottomnavigation.BottomNavigationView;
+import androidx.core.splashscreen.SplashScreen;
 
 public class TrikhaActivity1011 extends AppCompatActivity {
+
+    SplashScreen splashScreen;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        splashScreen = SplashScreen.installSplashScreen(this);
         setContentView(R.layout.activity_main);
+
+        // Keep splash screen on screen for exactly 5 seconds
+        final long splashDuration = 5000;
+        long startTime = System.currentTimeMillis();
+        splashScreen.setKeepOnScreenCondition(() ->
+                System.currentTimeMillis() - startTime < splashDuration
+        );
+
 
         BottomNavigationView bottomNavigationView = findViewById(R.id.bottomNavigationView);
 
