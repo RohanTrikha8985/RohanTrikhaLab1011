@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/rohRoh1an"
+        android:title="@string/ro1han"
+        android:icon="@drawable/home"/>
+    <item
+        android:id="@+id/rohTri2kha"
+        android:title="@string/tri2kha"
+        android:icon="@drawable/person"/>
+    <item
+        android:id="@+id/rohN01608985"
+        android:title="@string/n013608985"
+        android:icon="@drawable/time"/>
+    <item
+        android:id="@+id/rohR4T"
+        android:title="@string/r4t"
+        android:icon="@drawable/chat"/>
+    <item
+        android:id="@+id/rohRTNR"
+        android:title="@string/rtnr"
+        android:icon="@drawable/dns"/>
+</menu>

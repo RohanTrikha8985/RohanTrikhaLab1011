@@ -1,4 +1,11 @@
 <!-- Rohan Trikha N01608985 -->
 <resources>
     <string name="app_name">RohanLab1011</string>
+    <string name="ro1han">Ro1han</string>
+    <string name="tri2kha">Tri2kha</string>
+    <string name="n013608985">N013608985</string>
+    <string name="r4t">R4T</string>
+    <string name="rtnr">RTNR</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
 </resources>
