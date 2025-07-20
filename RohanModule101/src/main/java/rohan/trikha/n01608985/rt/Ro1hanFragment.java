@@ -120,19 +120,6 @@ public class Ro1hanFragment extends Fragment {
                 }
             }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
         });
         return view;
     }

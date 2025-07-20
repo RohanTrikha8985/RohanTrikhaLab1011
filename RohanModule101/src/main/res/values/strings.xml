@@ -23,4 +23,19 @@
     <string name="Device">https://images-na.ssl-images-amazon.com/images/I/71l5BknFltL.jpg</string>
     <string name="Home">https://www.livehome3d.com/assets/img/articles/design-house/how-to-design-a-house.jpg</string>
     <string name="Animal">https://images.squarespace-cdn.com/content/v1/55408447e4b0543265612fa6/1714545057173-E751CV4CI6HB9EYOTB20/Blue+Bird.jpg</string>
+    <string name="n01608985">N01608985</string>
+    <string name="farenheit">Fahrenheit</string>
+    <string name="celcius">Celsius</string>
+    <string name="rb1">Celsius</string>
+    <string name="rb2">Fahrenheit</string>
+    <string-array name="cities">
+        <item>Select Image</item>
+        <item>Toronto</item>
+        <item>Tokyo</item>
+        <item>New York</item>
+        <item>São Paulo</item>
+        <item>Bucharest</item>
+    </string-array>
+    <string name="weather_api_base_url">https://api.openweathermap.org/data/2.5/weather?q=</string>
+
 </resources>
