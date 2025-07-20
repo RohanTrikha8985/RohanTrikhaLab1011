@@ -24,7 +24,8 @@
         app:layout_constraintTop_toTopOf="parent" />
 
     <androidx.recyclerview.widget.RecyclerView
-        android:layout_width="406dp"
+        android:id="@+id/rohRecyclerView"
+        android:layout_width="match_parent"
         android:layout_height="185dp"
         android:layout_marginStart="2dp"
         android:layout_marginTop="120dp"
@@ -34,7 +35,8 @@
         app:layout_constraintTop_toTopOf="parent" />
 
     <WebView
-        android:layout_width="409dp"
+        android:id="@+id/rohWebView"
+        android:layout_width="match_parent"
         android:layout_height="424dp"
         android:layout_marginStart="1dp"
         android:layout_marginEnd="1dp"
