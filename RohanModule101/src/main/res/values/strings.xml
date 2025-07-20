@@ -29,7 +29,7 @@
     <string name="rb1">Celsius</string>
     <string name="rb2">Fahrenheit</string>
     <string-array name="cities">
-        <item>Select Image</item>
+        <item>Select City</item>
         <item>Toronto</item>
         <item>Tokyo</item>
         <item>New York</item>
@@ -37,5 +37,25 @@
         <item>Bucharest</item>
     </string-array>
     <string name="weather_api_base_url">https://api.openweathermap.org/data/2.5/weather?q=</string>
+    <string name="apiKey"><![CDATA[&appid=edc21c592053786168fc6bb2c54eedb5]]></string>
+    <string name="snackError">"Error: "</string>
+    <string name="dismiss">Dismiss</string>
+    <string name="fetching_url">"Fetching URL: "</string>
+    <string name="non_ok_http_response">"Non-OK HTTP Response: "</string>
+    <string name="error_downloading_json">"Error downloading JSON: "</string>
+    <string name="lon">"Lon: "</string>
+    <string name="lat">"\n\nLat: "</string>
+    <string name="country">"\n\nCountry: "</string>
+    <string name="humidity">"\n\nHumidity: "</string>
+    <string name="city">"\nCity: "</string>
+    <string name="desc">"\n\nDesc: "</string>
+    <string name="error_parsing_json">"Error parsing JSON: "</string>
+    <string name="select_city">Select City</string>
+    <string name="select_city_chosen_skipping_api_call">Select City chosen, skipping API call.</string>
+    <string name="temppref">TempPref</string>
+    <string name="temperature_1f_f">Temperature: %.1f°F</string>
+    <string name="temperature_1f_c">Temperature: %.1f°C</string>
+    <string name="fetching_weather_data">Fetching weather data...</string>
+    <string name="fetching_temperature">Fetching temperature...</string>
 
 </resources>

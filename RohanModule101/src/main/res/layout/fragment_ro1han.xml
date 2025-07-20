@@ -16,7 +16,7 @@
         android:layout_marginEnd="50dp"
         android:gravity="center"
         android:text="@string/rohan_trikha_n01608985"
-        android:textColor="#6e1011"
+        android:textColor="#DB0C0C"
         android:textSize="20sp"
         android:textStyle="bold"
         app:layout_constraintEnd_toEndOf="parent"
