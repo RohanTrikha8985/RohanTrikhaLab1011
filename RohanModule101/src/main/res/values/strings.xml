@@ -55,8 +55,9 @@
     <string name="temppref">TempPref</string>
     <string name="temperature_1f_f">Temperature: %.1f°F</string>
     <string name="temperature_1f_c">Temperature: %.1f°C</string>
-    <string name="fetching_weather_data">Fetching weather data...</string>
-    <string name="fetching_temperature">Fetching temperature...</string>
+    <string name="fetching_weather_data">Fetching weather data…</string>
+    <string name="fetching_temperature">Fetching temperature…</string>
     <string name="name_id">Rohan Trikha + N01608985</string>
+    <string name="textview">TextView</string>
 
 </resources>
