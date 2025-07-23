@@ -1,5 +1,8 @@
 <!-- Rohan Trikha N01608985 -->
 <resources>
+    <string name="select_image">Select Image</string>
+    <string name="download_image">Download Image</string>
+    <string name="please_select_an_image">Please select an image</string>
     <string name="app_name">RohanLab1011</string>
     <string name="ro1han">Ro1han</string>
     <string name="tri2kha">Tri2kha</string>
@@ -7,12 +10,8 @@
     <string name="r4t">R4T</string>
     <string name="rtnr">RTNR</string>
     <!-- TODO: Remove or change this placeholder text -->
-    <string name="hello_blank_fragment">Hello blank fragment</string>
     <string name="rohan_trikha_n01608985">Rohan Trikha N01608985</string>
-    <string name="download_image">Download Image</string>
-    <string name="please_select_an_image">Please select an image</string>
     <string name="error">"Error: "</string>
-    <string name="select_image">Select Image</string>
     <string name="nature">Nature</string>
     <string name="lizard">Lizard</string>
     <string name="phone">Phone</string>

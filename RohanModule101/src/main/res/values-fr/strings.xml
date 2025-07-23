@@ -1,0 +1,91 @@
+<!-- Rohan Trikha N01608985 -->
+<resources>
+    <string name="select_image">Sélectionnez une image</string>
+    <string name="download_image">Télécharger l\'image</string>
+    <string name="please_select_an_image">Veuillez sélectionner une image</string>
+    <string name="app_name">RohanLab1011</string>
+    <string name="ro1han">Ro1han</string>
+    <string name="tri2kha">Tri2kha</string>
+    <string name="n013608985">N013608985</string>
+    <string name="r4t">R4T</string>
+    <string name="rtnr">RTNR</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="rohan_trikha_n01608985">Rohan Trikha N01608985</string>
+    <string name="error">"Error: "</string>
+    <string name="nature">Nature</string>
+    <string name="lizard">Lizard</string>
+    <string name="phone">Phone</string>
+    <string name="house">House</string>
+    <string name="bird">Bird</string>
+    <string name="Tree"><![CDATA[https://images.ctfassets.net/hrltx12pl8hq/28ECAQiPJZ78hxatLTa7Ts/2f695d869736ae3b0de3e56ceaca3958/free-nature-images.jpg?fit=fill&w=1200&h=630]]></string>
+    <string name="Reptile">https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL2dldHR5aW1hZ2VzLTIwNzY5MTM3NzYuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo4Mjh9fX0=</string>
+    <string name="Device">https://images-na.ssl-images-amazon.com/images/I/71l5BknFltL.jpg</string>
+    <string name="Home">https://www.livehome3d.com/assets/img/articles/design-house/how-to-design-a-house.jpg</string>
+    <string name="Animal">https://images.squarespace-cdn.com/content/v1/55408447e4b0543265612fa6/1714545057173-E751CV4CI6HB9EYOTB20/Blue+Bird.jpg</string>
+    <string name="n01608985">N01608985</string>
+    <string name="farenheit">Fahrenheit</string>
+    <string name="celcius">Celsius</string>
+    <string name="rb1">Celsius</string>
+    <string name="rb2">Fahrenheit</string>
+    <string-array name="cities">
+        <item>Select City</item>
+        <item>Toronto</item>
+        <item>Tokyo</item>
+        <item>New York</item>
+        <item>São Paulo</item>
+        <item>Bucharest</item>
+    </string-array>
+    <string name="weather_api_base_url">https://api.openweathermap.org/data/2.5/weather?q=</string>
+    <string name="apiKey"><![CDATA[&appid=edc21c592053786168fc6bb2c54eedb5]]></string>
+    <string name="snackError">"Error: "</string>
+    <string name="dismiss">Dismiss</string>
+    <string name="fetching_url">"Fetching URL: "</string>
+    <string name="non_ok_http_response">"Non-OK HTTP Response: "</string>
+    <string name="error_downloading_json">"Error downloading JSON: "</string>
+    <string name="lon">"Lon: "</string>
+    <string name="lat">"\n\nLat: "</string>
+    <string name="country">"\n\nCountry: "</string>
+    <string name="humidity">"\n\nHumidity: "</string>
+    <string name="city">"\nCity: "</string>
+    <string name="desc">"\n\nDesc: "</string>
+    <string name="error_parsing_json">"Error parsing JSON: "</string>
+    <string name="select_city">Select City</string>
+    <string name="select_city_chosen_skipping_api_call">Select City chosen, skipping API call.</string>
+    <string name="temppref">TempPref</string>
+    <string name="temperature_1f_f">Temperature: %.1f°F</string>
+    <string name="temperature_1f_c">Temperature: %.1f°C</string>
+    <string name="fetching_weather_data">Fetching weather data…</string>
+    <string name="fetching_temperature">Fetching temperature…</string>
+    <string name="name_id">Rohan Trikha + N01608985</string>
+    <string name="textview">TextView</string>
+    <string name="nature_vid">Nature</string>
+    <string name="android_tutorial">Android Tutorial</string>
+    <string name="warframe_the_old_peace">Warframe: The Old Peace</string>
+    <string name="nature_url">https://www.youtube.com/watch?v=pJxeyK7it0o</string>
+    <string name="android_tutorial_url">https://www.youtube.com/watch?v=FjrKMcnKahY</string>
+    <string name="warframe_url">https://www.youtube.com/watch?v=1k93eOk-0ok</string>
+    <string name="watch_v">watch?v=</string>
+    <string name="embed">embed/</string>
+    <string name="coord">coord</string>
+    <string name="lon_weather">lon</string>
+    <string name="lat_weather">lat</string>
+    <string name="sys_weather">sys</string>
+    <string name="country_weather">country</string>
+    <string name="main">main</string>
+    <string name="humidity_weather">humidity</string>
+    <string name="humidity_percent">%</string>
+    <string name="temp">temp</string>
+    <string name="name">name</string>
+    <string name="description">description</string>
+    <string name="weather">weather</string>
+    <string name="tr2khafragment">Tr2khaFragment</string>
+    <string name="select_city_item">Select City</string>
+    <string name="selectedbutton">selectedButton</string>
+    <string name="celsius">Celsius</string>
+    <string name="celsius_rb">Celsius</string>
+    <string name="fahrenheit">Fahrenheit</string>
+    <string name="image_under_construction">Image under Construction</string>
+    <string name="textview_weather">TextView</string>
+    <string name="data">Data</string>
+
+</resources>
