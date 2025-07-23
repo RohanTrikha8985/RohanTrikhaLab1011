@@ -1,3 +1,4 @@
+// Rohan Trikha N01608985
 package rohan.trikha.n01608985.rt;
 
 import android.graphics.Bitmap;
@@ -22,11 +23,8 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.net.HttpURLConnection;
 import java.net.URL;
-import java.util.ArrayList;
 import java.util.Arrays;
-import java.util.BitSet;
 import java.util.List;
-import java.util.concurrent.Executor;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
