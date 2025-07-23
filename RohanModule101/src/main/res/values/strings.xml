@@ -59,5 +59,34 @@
     <string name="fetching_temperature">Fetching temperature…</string>
     <string name="name_id">Rohan Trikha + N01608985</string>
     <string name="textview">TextView</string>
+    <string name="nature_vid">Nature</string>
+    <string name="android_tutorial">Android Tutorial</string>
+    <string name="warframe_the_old_peace">Warframe: The Old Peace</string>
+    <string name="nature_url">https://www.youtube.com/watch?v=pJxeyK7it0o</string>
+    <string name="android_tutorial_url">https://www.youtube.com/watch?v=FjrKMcnKahY</string>
+    <string name="warframe_url">https://www.youtube.com/watch?v=1k93eOk-0ok</string>
+    <string name="watch_v">watch?v=</string>
+    <string name="embed">embed/</string>
+    <string name="coord">coord</string>
+    <string name="lon_weather">lon</string>
+    <string name="lat_weather">lat</string>
+    <string name="sys_weather">sys</string>
+    <string name="country_weather">country</string>
+    <string name="main">main</string>
+    <string name="humidity_weather">humidity</string>
+    <string name="humidity_percent">%</string>
+    <string name="temp">temp</string>
+    <string name="name">name</string>
+    <string name="description">description</string>
+    <string name="weather">weather</string>
+    <string name="tr2khafragment">Tr2khaFragment</string>
+    <string name="select_city_item">Select City</string>
+    <string name="selectedbutton">selectedButton</string>
+    <string name="celsius">Celsius</string>
+    <string name="celsius_rb">Celsius</string>
+    <string name="fahrenheit">Fahrenheit</string>
+    <string name="image_under_construction">Image under Construction</string>
+    <string name="textview_weather">TextView</string>
+    <string name="data">Data</string>
 
 </resources>

@@ -31,13 +31,13 @@ public class N013608985Fragment extends Fragment {
         webView.setWebViewClient(new WebViewClient());
 
         List<VidItem> vidItemList = Arrays.asList(
-                new VidItem("Nature",R.drawable.video,"https://www.youtube.com/watch?v=pJxeyK7it0o"),
-                new VidItem("Android Tutorial",R.drawable.video,"https://www.youtube.com/watch?v=FjrKMcnKahY"),
-                new VidItem("Warframe: The Old Peace",R.drawable.video,"https://www.youtube.com/watch?v=1k93eOk-0ok")
+                new VidItem(getString(R.string.nature_vid),R.drawable.video,getString(R.string.nature_url)),
+                new VidItem(getString(R.string.android_tutorial),R.drawable.video,getString(R.string.android_tutorial_url)),
+                new VidItem(getString(R.string.warframe_the_old_peace),R.drawable.video,getString(R.string.warframe_url))
                 );
 
         VidAdapter adapter = new VidAdapter(vidItemList, url -> {
-            String embeddedUrl = url.replace("watch?v=","embed/");
+            String embeddedUrl = url.replace(getString(R.string.watch_v),getString(R.string.embed));
             webView.loadUrl(embeddedUrl);
         });
         recyclerView.setLayoutManager(new LinearLayoutManager(getContext()));

@@ -11,6 +11,6 @@
         android:layout_height="match_parent"
         android:gravity="center"
         android:textColor="@color/black"
-        android:text="Image under Construction" />
+        android:text="@string/image_under_construction" />
 
 </FrameLayout>

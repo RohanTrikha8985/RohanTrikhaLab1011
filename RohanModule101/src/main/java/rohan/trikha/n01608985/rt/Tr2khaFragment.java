@@ -2,7 +2,6 @@ package rohan.trikha.n01608985.rt;
 
 import android.content.SharedPreferences;
 import android.os.Bundle;
-import android.provider.MediaStore;
 import android.util.Log;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -13,8 +12,6 @@ import android.widget.RadioButton;
 import android.widget.RadioGroup;
 import android.widget.Spinner;
 import android.widget.TextView;
-import android.widget.Toast;
-
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
@@ -26,10 +23,8 @@ import org.json.JSONObject;
 
 import java.io.BufferedInputStream;
 import java.io.BufferedReader;
-import java.io.IOException;
 import java.io.InputStream;
 import java.io.InputStreamReader;
-import java.lang.reflect.Array;
 import java.net.HttpURLConnection;
 import java.net.URL;
 import java.net.URLEncoder;
@@ -49,9 +44,6 @@ public class Tr2khaFragment extends Fragment {
     private View rootview;
     private ExecutorService executorService = Executors.newSingleThreadExecutor();
 
-    // Add this flag to skip first spinner onItemSelected call
-    private boolean isSpinnerInitial = true;
-
     @Nullable
     @Override
     public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container, @Nullable Bundle savedInstanceState) {
@@ -61,11 +53,11 @@ public class Tr2khaFragment extends Fragment {
         fahren = rootview.findViewById(R.id.rohRadioFaren);
 
         SharedPreferences prefs = requireContext().getSharedPreferences(getString(R.string.temppref),0);
-        String selected = prefs.getString("selectedButton","Celsius");
+        String selected = prefs.getString(getString(R.string.selectedbutton),getString(R.string.celsius));
 
-        if (selected.equals("Celsius")) {
+        if (selected.equals(getString(R.string.celsius_rb))) {
             celcius.setChecked(true);
-        } else if (selected.equals("Fahrenheit")) {
+        } else if (selected.equals(getString(R.string.fahrenheit))) {
             fahren.setChecked(true);
         }
 
@@ -93,7 +85,7 @@ public class Tr2khaFragment extends Fragment {
                 String checked = selectedRB.getText().toString();
                 SharedPreferences.Editor editor = prefs.edit();
 
-                editor.putString("selectedButton",checked);
+                editor.putString(getString(R.string.selectedbutton),checked);
                 editor.apply();
             }
         });
@@ -101,16 +93,12 @@ public class Tr2khaFragment extends Fragment {
         spin2.setOnItemSelectedListener(new AdapterView.OnItemSelectedListener() {
             @Override
             public void onItemSelected(AdapterView<?> adapterView, View view, int pos, long l) {
-                // Skip the first automatic callback on setup
-                if (isSpinnerInitial) {
-                    isSpinnerInitial = false;
-                    return;
-                }
+//
                 String city = cities[pos];
                 String selectedCity = adapterView.getItemAtPosition(pos).toString();
 
-                if (selectedCity.equals("Select City")) {
-                    Log.d("Tr2khaFragment", getString(R.string.select_city_chosen_skipping_api_call));
+                if (selectedCity.equals(getString(R.string.select_city_item))) {
+                    Log.d(getString(R.string.tr2khafragment), getString(R.string.select_city_chosen_skipping_api_call));
                     display_weather.setText("");
                     display_temp.setText("");
                     return;
@@ -129,7 +117,7 @@ public class Tr2khaFragment extends Fragment {
                             });
                             String encodedCity = URLEncoder.encode(city, StandardCharsets.UTF_8.toString());
                             url = getString(R.string.weather_api_base_url) + encodedCity + getString(R.string.apiKey);
-                            Log.d("Tr2khaFragment", getString(R.string.fetching_url) + url);
+                            Log.d(getString(R.string.tr2khafragment), getString(R.string.fetching_url) + url);
                             final String jsonObj = downloadJson(url);
 
                             requireActivity().runOnUiThread(new Runnable() {
@@ -175,11 +163,11 @@ public class Tr2khaFragment extends Fragment {
                     contentBuilder.append(line);
                 }
             } else {
-                Log.e("Tr2khaFragment", getString(R.string.non_ok_http_response) + responseCode);
+                Log.e(getString(R.string.tr2khafragment), getString(R.string.non_ok_http_response) + responseCode);
             }
         } catch (Exception e) {
             e.printStackTrace();
-            Log.e("Tr2khaFragment", getString(R.string.error_downloading_json) + e.getMessage());
+            Log.e(getString(R.string.tr2khafragment), getString(R.string.error_downloading_json) + e.getMessage());
         } finally {
             if (httpURLConnection != null) {
                 httpURLConnection.disconnect();
@@ -191,21 +179,21 @@ public class Tr2khaFragment extends Fragment {
     private void displayWeather(String jsonObject) {
         try {
             JSONObject jsonWeather = new JSONObject(jsonObject);
-            JSONArray weatherDataArr= jsonWeather.getJSONArray("weather");
+            JSONArray weatherDataArr= jsonWeather.getJSONArray(getString(R.string.weather));
             String results = "";
 
-            JSONObject coordObj = jsonWeather.getJSONObject("coord");
-            results += getString(R.string.lon) + coordObj.getString("lon");
-            results += getString(R.string.lat) + coordObj.getString("lat");
+            JSONObject coordObj = jsonWeather.getJSONObject(getString(R.string.coord));
+            results += getString(R.string.lon) + coordObj.getString(getString(R.string.lon_weather));
+            results += getString(R.string.lat) + coordObj.getString(getString(R.string.lat_weather));
 
-            JSONObject sysObj = jsonWeather.getJSONObject("sys");
-            results += getString(R.string.country) + sysObj.getString("country");
+            JSONObject sysObj = jsonWeather.getJSONObject(getString(R.string.sys_weather));
+            results += getString(R.string.country) + sysObj.getString(getString(R.string.country_weather));
 
-            JSONObject dataObj = jsonWeather.getJSONObject("main");
-            results += getString(R.string.humidity) + dataObj.getString("humidity") + "%";
-            double kelvinTemp = dataObj.getDouble("temp");
+            JSONObject dataObj = jsonWeather.getJSONObject(getString(R.string.main));
+            results += getString(R.string.humidity) + dataObj.getString(getString(R.string.humidity_weather)) + getString(R.string.humidity_percent);
+            double kelvinTemp = dataObj.getDouble(getString(R.string.temp));
 
-            results += getString(R.string.city) + jsonWeather.getString("name");
+            results += getString(R.string.city) + jsonWeather.getString(getString(R.string.name));
 
             if (fahren.isChecked()) {
                 double FTemp = (kelvinTemp - 273.15) * 9 / 5 + 32;
@@ -218,14 +206,14 @@ public class Tr2khaFragment extends Fragment {
 
             for (int i = 0; i < weatherDataArr.length(); i++) {
                 JSONObject jsonObj = weatherDataArr.getJSONObject(i);
-                results +=getString(R.string.desc)+jsonObj.getString("description");
+                results +=getString(R.string.desc)+jsonObj.getString(getString(R.string.description));
             }
 
             display_weather.setText(results);
 
         } catch (Exception e) {
             e.printStackTrace();
-            Log.e("Tr2khaFragment", getString(R.string.error_parsing_json) + e.getMessage());
+            Log.e(getString(R.string.tr2khafragment), getString(R.string.error_parsing_json) + e.getMessage());
         }
     }
 }
