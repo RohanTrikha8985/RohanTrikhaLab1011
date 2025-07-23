@@ -53,7 +53,7 @@ public class TrikhaActivity1011 extends AppCompatActivity {
             } else if (item.getItemId() == R.id.rohRTNR) {
                 selectedFrag = fifthFragment;
             }
-            //Set the current tab to whatever the tab is switched to after the if-else block
+            // Set the current tab to whatever the tab is switched to after the if-else block
             if (selectedFrag != null) {
                 getSupportFragmentManager()
                         .beginTransaction()
