@@ -1,14 +1,32 @@
 // Rohan Trikha N01608985
 package rohan.trikha.n01608985.rt;
 
+import android.Manifest;
+import android.annotation.SuppressLint;
+import android.content.ActivityNotFoundException;
+import android.content.ContentResolver;
+import android.content.Intent;
+import android.content.pm.PackageManager;
+import android.database.Cursor;
+import android.os.Build;
 import android.os.Bundle;
+import android.provider.ContactsContract;
+import android.view.Menu;
+import android.view.MenuItem;
+import android.widget.Toast;
+
+import androidx.appcompat.widget.Toolbar;
+
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.app.ActivityCompat;
+import androidx.core.content.ContextCompat;
 import androidx.fragment.app.Fragment;
 import com.google.android.material.bottomnavigation.BottomNavigationView;
 import androidx.core.splashscreen.SplashScreen;
 
 public class TrikhaActivity1011 extends AppCompatActivity {
 
+    private final int REQUEST_CONTACT_PERMS = 1;
     SplashScreen splashScreen;
 
     @Override
@@ -18,11 +36,15 @@ public class TrikhaActivity1011 extends AppCompatActivity {
         setContentView(R.layout.activity_main);
 
         // Keep splash screen on screen for exactly 5 seconds
-        final long splashDuration = 5000;
+        final long splashDuration = 500;
         long startTime = System.currentTimeMillis();
         splashScreen.setKeepOnScreenCondition(() ->
                 System.currentTimeMillis() - startTime < splashDuration
         );
+
+        Toolbar toolbar = findViewById(R.id.rohtoolbar);
+        setSupportActionBar(toolbar);
+        toolbar.setTitle("RohanLab1011");
 
 
         BottomNavigationView bottomNavigationView = findViewById(R.id.bottomNavigationView);
@@ -63,5 +85,76 @@ public class TrikhaActivity1011 extends AppCompatActivity {
             }
             return false;
         });
+    }
+
+    @Override
+    public boolean onCreateOptionsMenu(Menu menu) {
+        getMenuInflater().inflate(R.menu.menu,menu);
+        return true;
+    }
+
+    @Override
+    public boolean onOptionsItemSelected(MenuItem item) {
+        if (item.getItemId() == R.id.rohContacts) {
+            checkPermission();
+            return true;
+        }
+        return super.onOptionsItemSelected(item); // pass unhandled items up
+
+    }
+
+    private void checkPermission() {
+        if (ContextCompat.checkSelfPermission(this, Manifest.permission.READ_CONTACTS)
+                != PackageManager.PERMISSION_GRANTED) {
+            ActivityCompat.requestPermissions(this, new String[]{Manifest.permission.READ_CONTACTS},
+                    REQUEST_CONTACT_PERMS);
+        } else {
+            openContacts();
+        }
+    }
+
+    public void onRequestPermissionsResult(int requestCode, String[] permissions, int[] grantResults) {
+        super.onRequestPermissionsResult(requestCode,permissions,grantResults);
+        if (requestCode == REQUEST_CONTACT_PERMS) {
+            if (grantResults.length > 0 && grantResults[0] == PackageManager.PERMISSION_GRANTED) {
+                openContacts();
+            } else {
+                Toast.makeText(this, "Permission Denied", Toast.LENGTH_LONG).show();
+            }
+        }
+
+    }
+
+    private void openContacts() {
+        Intent intent = new Intent(Intent.ACTION_VIEW,ContactsContract.Contacts.CONTENT_URI);
+        startActivity(intent);
+        getContacts();
+    }
+
+    private int getContacts() {
+        ContentResolver contentResolver = getContentResolver();
+        Cursor cursor = null;
+        int contactCount = 0;
+
+        try {
+            cursor = contentResolver.query(
+                    ContactsContract.Contacts.CONTENT_URI,
+                    null,
+                    null,
+                    null,
+                    null);
+
+            if (cursor != null) {
+                contactCount = cursor.getCount();
+                Toast.makeText(this,"Contacts: " + contactCount, Toast.LENGTH_LONG).show();
+            }
+
+
+        } finally {
+            if (cursor != null) {
+                cursor.close();
+            }
+        }
+        return contactCount;
     }
 }

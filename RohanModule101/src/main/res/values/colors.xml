@@ -7,4 +7,5 @@
     <color name="colorAccent">#FFFFFFFF</color>
     <color name="bottomNav">#FFFFFFFF</color>
     <color name="bottomNavDark">#808080</color>
+    <color name="purple">#8A04A2</color>
 </resources>
