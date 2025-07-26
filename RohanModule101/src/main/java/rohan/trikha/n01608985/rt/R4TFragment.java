@@ -38,35 +38,35 @@ public class R4TFragment extends Fragment {
         // Inflate the layout for this fragment
         View view =  inflater.inflate(R.layout.fragment_r4_t, container, false);
 
-//        MobileAds.initialize(requireContext(), new OnInitializationCompleteListener() {
-//            @Override
-//            public void onInitializationComplete(@NonNull InitializationStatus initializationStatus) {
-//            }
-//        });
-//        adView = view.findViewById(R.id.adView);
-//        AdRequest adRequest = new AdRequest.Builder().build();
-//        adView.loadAd(adRequest);
-//
-//        adView.setAdListener(new AdListener() {
-//            @Override
-//            public void onAdLoaded() {
-//                super.onAdLoaded();
-//                Toast.makeText(requireContext(),"Ad successfully loaded!", Toast.LENGTH_LONG).show();
-//            }
-//
-//            @Override
-//            public void onAdClicked() {
-//                super.onAdClicked();
-//                count ++;
-//                Toast.makeText(requireContext(),"Rohan Trikha + " +count,Toast.LENGTH_LONG).show();
-//            }
-//
-//            @Override
-//            public void onAdFailedToLoad(@NonNull LoadAdError loadAdError) {
-//                super.onAdFailedToLoad(loadAdError);
-//                Toast.makeText(requireContext(),"Ad failed to load", Toast.LENGTH_LONG).show();
-//            }
-//        });
+        MobileAds.initialize(requireContext(), new OnInitializationCompleteListener() {
+            @Override
+            public void onInitializationComplete(@NonNull InitializationStatus initializationStatus) {
+            }
+        });
+        adView = view.findViewById(R.id.adView);
+        AdRequest adRequest = new AdRequest.Builder().build();
+        adView.loadAd(adRequest);
+
+        adView.setAdListener(new AdListener() {
+            @Override
+            public void onAdLoaded() {
+                super.onAdLoaded();
+                Toast.makeText(requireContext(),"Ad successfully loaded!", Toast.LENGTH_LONG).show();
+            }
+
+            @Override
+            public void onAdClicked() {
+                super.onAdClicked();
+                count ++;
+                Toast.makeText(requireContext(),"Rohan Trikha + " +count,Toast.LENGTH_LONG).show();
+            }
+
+            @Override
+            public void onAdFailedToLoad(@NonNull LoadAdError loadAdError) {
+                super.onAdFailedToLoad(loadAdError);
+                Toast.makeText(requireContext(),"Ad failed to load", Toast.LENGTH_LONG).show();
+            }
+        });
 
         TextClock tclock = view.findViewById(R.id.textClock);
         tclock.setFormat12Hour("hh:mm:ss");
