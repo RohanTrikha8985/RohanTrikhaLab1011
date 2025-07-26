@@ -87,5 +87,6 @@
     <string name="image_under_construction">Image under Construction</string>
     <string name="textview_weather">TextView</string>
     <string name="data">Data</string>
+    <string name="location">Location</string>
 
 </resources>
