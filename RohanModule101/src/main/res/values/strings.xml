@@ -84,9 +84,13 @@
     <string name="celsius">Celsius</string>
     <string name="celsius_rb">Celsius</string>
     <string name="fahrenheit">Fahrenheit</string>
-    <string name="image_under_construction">Image under Construction</string>
     <string name="textview_weather">TextView</string>
     <string name="data">Data</string>
     <string name="location">Location</string>
+    <string name="enter_course_name">Enter Course Name</string>
+    <string name="enter_course_description">Enter Course Description</string>
+    <string name="add">Add</string>
+    <string name="delete">Delete</string>
+    <string name="contacts">Contacts</string>
 
 </resources>

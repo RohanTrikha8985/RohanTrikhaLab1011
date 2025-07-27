@@ -2,8 +2,6 @@
 package rohan.trikha.n01608985.rt;
 
 import static androidx.core.content.ContextCompat.checkSelfPermission;
-import static androidx.core.content.ContextCompat.getSystemService;
-import static androidx.core.content.ContextCompat.registerReceiver;
 
 import android.Manifest;
 import android.app.NotificationChannel;

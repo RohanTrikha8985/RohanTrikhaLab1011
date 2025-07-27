@@ -9,7 +9,6 @@
     <string name="n013608985">N013608985</string>
     <string name="r4t">R4T</string>
     <string name="rtnr">RTNR</string>
-    <!-- TODO: Remove or change this placeholder text -->
     <string name="rohan_trikha_n01608985">Rohan Trikha N01608985</string>
     <string name="error">"Error: "</string>
     <string name="nature">Nature</string>
@@ -87,5 +86,16 @@
     <string name="image_under_construction">Image under Construction</string>
     <string name="textview_weather">TextView</string>
     <string name="data">Data</string>
+    <string name="location">Location</string>
+    <string name="persistent_file">Persistent File\n</string>
+    <string name="cache_file">Cache File</string>
+    <string name="create_file">Create File</string>
+    <string name="delete_file">Delete File\n</string>
+    <string name="enter_course_name">Enter Course Name\n</string>
+    <string name="enter_course_description">Enter Course Description</string>
+    <string name="add">Add</string>
+    <string name="delete">Delete\n</string>
+    <string name="contacts">Contacts</string>
+
 
 </resources>
