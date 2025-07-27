@@ -57,14 +57,21 @@ public class RTNRFragment extends Fragment {
 
                 if (course_name.isEmpty()) {
                     courseNameEdt.setError("Please enter course name");
+                } else if (!course_name.matches("^[A-Z]{4}-\\d{3}$")) {
+                    courseNameEdt.setError("Invalid course name");
                 }
 
-                
+                if (course_desc.isEmpty()) {
+                    courseDescEdt.setError("Please enter course description");
+                }
 
-                // below line is use to add data to array list.
-                courseModalArrayList.add(new CourseModal(courseNameEdt.getText().toString(), courseDescEdt.getText().toString()));
-                // notifying adapter when new data added.
-                adapter.notifyItemInserted(courseModalArrayList.size());
+
+                if ((!course_name.isEmpty()) && (!course_desc.isEmpty()) && (course_name.matches("^[A-Z]{4}-\\d{3}$"))) {
+                    // below line is use to add data to array list.
+                    courseModalArrayList.add(new CourseModal(courseNameEdt.getText().toString(), courseDescEdt.getText().toString()));
+                    // notifying adapter when new data added.
+                    adapter.notifyItemInserted(courseModalArrayList.size());
+                }
             }
         });
         return view;
