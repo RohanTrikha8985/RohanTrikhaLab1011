@@ -40,23 +40,23 @@
             // setting data to our views of recycler view.
             CourseModal modal = courseModalArrayList.get(position);
 
-//            holder.itemView.setOnLongClickListener(new View.OnLongClickListener() {
-//                @Override
-//                public boolean onLongClick(View view) {
-//                    int current_pos = holder.getBindingAdapterPosition();
-//                    if (current_pos != RecyclerView.NO_POSITION) {
-//                        CourseModal course = courseModalArrayList.get(current_pos);
-//                        String nodeId = course.getId();
-//                        if (nodeId != null) {
-//                            courseRef.child(nodeId).removeValue();
-//                            courseModalArrayList.remove(current_pos);
-//                            notifyItemRemoved(current_pos);
-//                        }
-//                        return true;
-//                    }
-//                    return false;
-//                }
-//            });
+            holder.itemView.setOnLongClickListener(new View.OnLongClickListener() {
+                @Override
+                public boolean onLongClick(View view) {
+                    int current_pos = holder.getBindingAdapterPosition();
+                    if (current_pos != RecyclerView.NO_POSITION) {
+                        CourseModal course = courseModalArrayList.get(current_pos);
+                        String nodeId = course.getId();
+                        if (nodeId != null) {
+                            courseRef.child(nodeId).removeValue();
+                            courseModalArrayList.remove(current_pos);
+                            notifyItemRemoved(current_pos);
+                        }
+                        return true;
+                    }
+                    return false;
+                }
+            });
 
             holder.courseNameTV.setText(modal.getCourseName());
             holder.courseDescTV.setText(modal.getCourseDesc());
