@@ -9,6 +9,8 @@
     import androidx.annotation.NonNull;
     import androidx.recyclerview.widget.RecyclerView;
 
+    import com.google.firebase.database.DatabaseReference;
+
     import java.util.ArrayList;
 
     public class CourseAdapter extends RecyclerView.Adapter<CourseAdapter.ViewHolder> {
@@ -16,11 +18,13 @@
         // creating a variable for array list and context.
         private ArrayList<CourseModal> courseModalArrayList;
         private Context context;
+        private DatabaseReference courseRef;
 
         // creating a constructor for our variables.
-        public CourseAdapter(ArrayList<CourseModal> courseModalArrayList, Context context) {
+        public CourseAdapter(ArrayList<CourseModal> courseModalArrayList, Context context, DatabaseReference courseRef) {
             this.courseModalArrayList = courseModalArrayList;
             this.context = context;
+            this.courseRef = courseRef;
         }
 
         @NonNull
@@ -35,8 +39,27 @@
         public void onBindViewHolder(@NonNull ViewHolder holder, int position) {
             // setting data to our views of recycler view.
             CourseModal modal = courseModalArrayList.get(position);
+
+//            holder.itemView.setOnLongClickListener(new View.OnLongClickListener() {
+//                @Override
+//                public boolean onLongClick(View view) {
+//                    int current_pos = holder.getBindingAdapterPosition();
+//                    if (current_pos != RecyclerView.NO_POSITION) {
+//                        CourseModal course = courseModalArrayList.get(current_pos);
+//                        String nodeId = course.getId();
+//                        if (nodeId != null) {
+//                            courseRef.child(nodeId).removeValue();
+//                            courseModalArrayList.remove(current_pos);
+//                            notifyItemRemoved(current_pos);
+//                        }
+//                        return true;
+//                    }
+//                    return false;
+//                }
+//            });
+
             holder.courseNameTV.setText(modal.getCourseName());
-            holder.courseDescTV.setText(modal.getCourseDescription());
+            holder.courseDescTV.setText(modal.getCourseDesc());
         }
 
         @Override

@@ -1,32 +1,25 @@
-// Rohan Trikha N01608985
 package rohan.trikha.n01608985.rt;
 
 public class CourseModal {
-    // variables for our course
-    // name and description.
+    private String id;
     private String courseName;
-    private String courseDescription;
+    private String courseDesc;
 
-    // creating constructor for our variables.
-    public CourseModal(String courseName, String courseDescription) {
+    // Default constructor for Firebase
+    public CourseModal() {}
+
+    public CourseModal(String courseName, String courseDesc, String id) {
+        this.id = id;
         this.courseName = courseName;
-        this.courseDescription = courseDescription;
+        this.courseDesc = courseDesc;
     }
 
-    // creating getter and setter methods.
-    public String getCourseName() {
-        return courseName;
-    }
+    public String getId() { return id; }
+    public void setId(String id) { this.id = id; }
 
-    public void setCourseName(String courseName) {
-        this.courseName = courseName;
-    }
+    public String getCourseName() { return courseName; }
+    public void setCourseName(String courseName) { this.courseName = courseName; }
 
-    public String getCourseDescription() {
-        return courseDescription;
-    }
-
-    public void setCourseDescription(String courseDescription) {
-        this.courseDescription = courseDescription;
-    }
+    public String getCourseDesc() { return courseDesc; }
+    public void setCourseDesc(String courseDesc) { this.courseDesc = courseDesc; }
 }
