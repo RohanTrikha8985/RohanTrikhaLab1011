@@ -33,13 +33,13 @@ import java.util.ArrayList;
 public class RTNRFragment extends Fragment {
     // creating variables for our ui components.
     private EditText courseNameEdt, courseDescEdt;
-    private Button addBtn, saveBtn, deleteBtn;
+    private Button addBtn, deleteBtn;
     private RecyclerView courseRV;
 
     // variable for our adapter class and array list
     private CourseAdapter adapter;
     private ArrayList<CourseModal> courseModalArrayList;
-    DatabaseReference courseName,courseDesc;
+    String id;
 
     @Override
     public View onCreateView(LayoutInflater inflater, ViewGroup container,
@@ -85,7 +85,7 @@ public class RTNRFragment extends Fragment {
                     // notifying adapter when new data added.
                     adapter.notifyItemInserted(courseModalArrayList.size());
 
-                    CourseItem item = new CourseItem(course_name,course_desc);
+                    CourseItem item = new CourseItem(course_name,course_desc,id);
 
                     DatabaseReference courseRef = FirebaseDatabase.getInstance()
                             .getReference("Courses");
