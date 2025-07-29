@@ -229,16 +229,12 @@ public class R4TFragment extends Fragment {
 
     private void showNotifications(){
 
-        Uri soundUri = RingtoneManager.getDefaultUri(RingtoneManager.TYPE_NOTIFICATION);
-
         NotificationCompat.Builder builder = new NotificationCompat.Builder(requireContext(),CHANNEL_ID)
                 .setSmallIcon(R.drawable.notification_icon)
                 .setContentTitle(getString(R.string.rohan_trikha_location_determined))
                 .setContentText(getString(R.string.latitude)+latitude+","+getString(R.string.longitude)+longitude)
                 .setPriority(NotificationCompat.PRIORITY_DEFAULT)
-                .setSilent(false)
-                .setSound(soundUri)
-                .setVibrate(new long[]{0,500,200});
+                .setSilent(false);
         try {
             NotificationManagerCompat.from(requireContext()).notify(1, builder.build());
         } catch (SecurityException e) {

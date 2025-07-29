@@ -8,9 +8,11 @@ import android.content.ContentResolver;
 import android.content.Intent;
 import android.content.pm.PackageManager;
 import android.database.Cursor;
+import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
 import android.provider.ContactsContract;
+import android.provider.Settings;
 import android.view.Menu;
 import android.view.MenuItem;
 import android.widget.Toast;
@@ -28,6 +30,8 @@ public class TrikhaActivity1011 extends AppCompatActivity {
 
     private final int REQUEST_CONTACT_PERMS = 1;
     SplashScreen splashScreen;
+
+    private boolean hasRequestedContactsPermsBefore= false;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -118,11 +122,21 @@ public class TrikhaActivity1011 extends AppCompatActivity {
         if (requestCode == REQUEST_CONTACT_PERMS) {
             if (grantResults.length > 0 && grantResults[0] == PackageManager.PERMISSION_GRANTED) {
                 openContacts();
-            } else {
+            } else if (!hasRequestedContactsPermsBefore){ // if First time requesting perms
+                hasRequestedContactsPermsBefore = true;
                 Toast.makeText(this, "Permission Denied", Toast.LENGTH_LONG).show();
+            } else {
+                openAppSettings();
             }
         }
 
+    }
+
+    private void openAppSettings() {
+        Intent intent = new Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS);
+        Uri uri = Uri.fromParts("package",getPackageName(),null);
+        intent.setData(uri);
+        startActivity(intent);
     }
 
     private void openContacts() {
