@@ -166,7 +166,7 @@ public class R4TFragment extends Fragment {
                     showNotifications();
                 } else {
                     Snackbar snackbar = Snackbar.make(view, R.string.notification_permission_denied, Snackbar.LENGTH_INDEFINITE);
-                    snackbar.setAction((getString(R.string.dismiss), new View.OnClickListener() {
+                    snackbar.setAction((getString(R.string.dismiss)), new View.OnClickListener() {
                         @Override
                         public void onClick(View view) {
                             snackbar.dismiss();
