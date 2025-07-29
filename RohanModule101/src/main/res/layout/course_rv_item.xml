@@ -19,7 +19,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:padding="8dp"
-            android:text="Course Name"
+            android:text="@string/course_name"
             android:textColor="@color/black"
             android:textSize="18sp" />
 
@@ -30,7 +30,7 @@
             android:layout_height="wrap_content"
             android:layout_below="@id/rohTVCourseName"
             android:padding="5dp"
-            android:text="Course Desc"
+            android:text="@string/course_desc"
             android:textColor="@color/black" />
 
     </RelativeLayout>

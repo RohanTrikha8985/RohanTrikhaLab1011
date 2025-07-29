@@ -104,6 +104,16 @@
     <string name="notif">notif</string>
     <string name="app_notifications">App Notifications</string>
     <string name="channel_for_app_notifications">Channel for app notifications</string>
+    <string name="courses">Courses</string>
+    <string name="please_enter_course_name">Please enter course name</string>
+    <string name="course_name_regex">^[A-Z]{4}-\\d{3}$</string>
+    <string name="invalid_course_name">Invalid course name</string>
+    <string name="please_enter_course_description">Please enter course description</string>
+    <string name="no_data_to_delete">No data to delete</string>
+    <string name="failed_to_read_data">Failed to read data</string>
+    <string name="failed_to_read_value">Failed to read value.</string>
+    <string name="course_name">Course Name</string>
+    <string name="course_desc">Course Desc</string>
 
 
 </resources>

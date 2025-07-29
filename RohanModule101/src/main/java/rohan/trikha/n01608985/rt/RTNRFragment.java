@@ -47,7 +47,7 @@ public class RTNRFragment extends Fragment {
         courseRV = view.findViewById(R.id.rohRVCourses);
 
         courseModalArrayList = new ArrayList<>();
-        courseRef = FirebaseDatabase.getInstance().getReference("Courses");
+        courseRef = FirebaseDatabase.getInstance().getReference(getString(R.string.courses));
 
         buildRecyclerView();
 
@@ -56,15 +56,15 @@ public class RTNRFragment extends Fragment {
             String course_desc = courseDescEdt.getText().toString();
 
             if (course_name.isEmpty()) {
-                courseNameEdt.setError("Please enter course name");
+                courseNameEdt.setError(getString(R.string.please_enter_course_name));
                 return;
             }
-            if (!course_name.matches("^[A-Z]{4}-\\d{3}$")) {
-                courseNameEdt.setError("Invalid course name");
+            if (!course_name.matches(getString(R.string.course_name_regex))) {
+                courseNameEdt.setError(getString(R.string.invalid_course_name));
                 return;
             }
             if (course_desc.isEmpty()) {
-                courseDescEdt.setError("Please enter course description");
+                courseDescEdt.setError(getString(R.string.please_enter_course_description));
                 return;
             }
 
@@ -85,7 +85,7 @@ public class RTNRFragment extends Fragment {
 
         deleteBtn.setOnClickListener(v -> {
             if (courseModalArrayList.isEmpty()) {
-                Toast.makeText(getContext(), "No data to delete", Toast.LENGTH_SHORT).show();
+                Toast.makeText(getContext(), R.string.no_data_to_delete, Toast.LENGTH_SHORT).show();
                 return;
             }
             courseRef.setValue(null);
@@ -108,8 +108,8 @@ public class RTNRFragment extends Fragment {
 
             @Override
             public void onCancelled(@NonNull DatabaseError error) {
-                Toast.makeText(getContext(), "Failed to read data", Toast.LENGTH_SHORT).show();
-                Log.w(TAG, "Failed to read value.", error.toException());
+                Toast.makeText(getContext(), R.string.failed_to_read_data, Toast.LENGTH_SHORT).show();
+                Log.w(TAG, getString(R.string.failed_to_read_value), error.toException());
             }
         });
 
