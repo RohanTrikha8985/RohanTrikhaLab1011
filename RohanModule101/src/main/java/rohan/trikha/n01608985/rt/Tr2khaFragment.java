@@ -66,7 +66,7 @@ public class Tr2khaFragment extends Fragment {
         RadioGroup toggleGroup = rootview.findViewById(R.id.rohRadioGrp); // Initialze toggleGroup for RBs
         Spinner spin2 = rootview.findViewById(R.id.rohSpinner2); // Initialize spinner for cities
 
-        display_weather = rootview.findViewById(R.id.textView2); // Initialize textViews for weather
+        display_weather = rootview.findViewById(R.id.rohTextView2); // Initialize textViews for weather
         display_temp = rootview.findViewById(R.id.rohTextView); // Initialize textview for temperature
 
         cities = getResources().getStringArray(R.array.cities); /*Store the cities array defined in string xml

@@ -73,7 +73,7 @@ public class R4TFragment extends Fragment {
             public void onInitializationComplete(@NonNull InitializationStatus initializationStatus) {
             }
         });
-        adView = view.findViewById(R.id.adView);
+        adView = view.findViewById(R.id.rohAdView);
         AdRequest adRequest = new AdRequest.Builder().build();
         adView.loadAd(adRequest);
 
@@ -98,16 +98,16 @@ public class R4TFragment extends Fragment {
             }
         });
 
-        TextClock tclock = view.findViewById(R.id.textClock);
+        TextClock tclock = view.findViewById(R.id.rohTextClock);
         tclock.setFormat12Hour("hh:mm:ss");
 
-        TextView txtView = view.findViewById(R.id.textView3);
+        TextView txtView = view.findViewById(R.id.rohTextView3);
 
         String currentDate = new SimpleDateFormat("yyyy-MM-dd", Locale.getDefault())
                 .format(new Date());
         txtView.setText(currentDate);
 
-        Button location_button = view.findViewById(R.id.button);
+        Button location_button = view.findViewById(R.id.rohButton);
 
         location_button.setOnClickListener(new View.OnClickListener() {
             @Override
@@ -115,17 +115,6 @@ public class R4TFragment extends Fragment {
                 checkPermission();
             }
         });
-
-
-
-
-
-
-
-
-
-
-
         return view;
     }
 

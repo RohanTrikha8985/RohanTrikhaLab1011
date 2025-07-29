@@ -42,12 +42,12 @@ public class TrikhaActivity1011 extends AppCompatActivity {
                 System.currentTimeMillis() - startTime < splashDuration
         );
 
-        Toolbar toolbar = findViewById(R.id.rohtoolbar);
+        Toolbar toolbar = findViewById(R.id.rohToolbar);
         setSupportActionBar(toolbar);
         toolbar.setTitle("RohanLab1011");
 
 
-        BottomNavigationView bottomNavigationView = findViewById(R.id.bottomNavigationView);
+        BottomNavigationView bottomNavigationView = findViewById(R.id.rohBottomNavigationView);
 
         Fragment firstFragment = new Ro1hanFragment();
         Fragment secondFragment = new Tr2khaFragment();

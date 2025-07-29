@@ -62,8 +62,8 @@ public class VidAdapter extends RecyclerView.Adapter<VidAdapter.VideoViewHolder>
         // Constructor for VideoViewHolder, called for each item view created
         VideoViewHolder(View itemView) {
             super(itemView); // Pass the item view to the parent viewHolder class
-            tv = itemView.findViewById(R.id.textView); // Find and store the textView inside this item layout
-            img = itemView.findViewById(R.id.imageView); // Find and store the imageview inside this item layout
+            tv = itemView.findViewById(R.id.rohTextView); // Find and store the textView inside this item layout
+            img = itemView.findViewById(R.id.rohImageView); // Find and store the imageview inside this item layout
         }
     }
 }
