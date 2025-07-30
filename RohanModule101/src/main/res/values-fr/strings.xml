@@ -114,6 +114,8 @@
     <string name="failed_to_read_value">Failed to read value.</string>
     <string name="course_name">Course Name</string>
     <string name="course_desc">Course Desc</string>
+    <string name="rohanlab1011">RohanLab1011</string>
+    <string name="permission_denied">Permission Denied</string>
 
 
 </resources>

@@ -91,7 +91,7 @@
     <string name="enter_course_description">Enter Course Description</string>
     <string name="add">Add</string>
     <string name="delete">Delete</string>
-    <string name="contacts">Contacts</string>
+    <string name="contacts">Contacts: </string>
     <string name="ad_successfully_loaded">Ad successfully loaded!</string>
     <string name="rohan_trikha">"Rohan Trikha + "</string>
     <string name="ad_failed_to_load">Ad failed to load</string>

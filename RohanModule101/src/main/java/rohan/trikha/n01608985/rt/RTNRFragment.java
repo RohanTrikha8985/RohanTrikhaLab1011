@@ -119,6 +119,7 @@ public class RTNRFragment extends Fragment {
                 for (DataSnapshot childSnapShot : snapshot.getChildren()) {
                     CourseModal course = childSnapShot.getValue(CourseModal.class);
                     if (course != null) {
+                        course.setId(childSnapShot.getKey());
                         courseModalArrayList.add(course); // Add each course from DB to local list
                     }
                 }

@@ -43,13 +43,13 @@
             holder.itemView.setOnLongClickListener(new View.OnLongClickListener() {
                 @Override
                 public boolean onLongClick(View view) {
-                    int current_pos = holder.getBindingAdapterPosition();
-                    if (current_pos != RecyclerView.NO_POSITION) {
-                        CourseModal course = courseModalArrayList.get(current_pos);
-                        String nodeId = course.getId();
-                        if (nodeId != null) {
-                            courseRef.child(nodeId).removeValue();
-                            courseModalArrayList.remove(current_pos);
+                    int current_pos = holder.getBindingAdapterPosition(); // Gets position of item in the list
+                    if (current_pos != RecyclerView.NO_POSITION) { // If the position is valid
+                        CourseModal course = courseModalArrayList.get(current_pos); // Retrieve the course data about that item at that position
+                        String nodeId = course.getId(); // Get the course id of that item
+                        if (nodeId != null) { // If the id exists
+                            courseRef.child(nodeId).removeValue(); // Remove the child node
+                            courseModalArrayList.remove(current_pos); // Remove cell from recycler view
                             notifyItemRemoved(current_pos);
                         }
                         return true;
