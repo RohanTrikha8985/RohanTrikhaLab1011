@@ -104,8 +104,8 @@ public class R4TFragment extends Fragment {
         });
 
         // Configure TextClock format
-        TextClock tclock = view.findViewById(R.id.rohTextClock);
-        tclock.setFormat12Hour(getString(R.string.hh_mm_ss));
+        //TextClock tclock = view.findViewById(R.id.rohTextClock);
+        //tclock.setFormat12Hour(getString(R.string.hh_mm_ss));
 
         // Set current date in TextView
         TextView txtView = view.findViewById(R.id.rohTextView3);

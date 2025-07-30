@@ -14,7 +14,7 @@
         android:layout_height="39dp"
         android:layout_marginTop="164dp"
         android:layout_marginEnd="16dp"
-        android:format24Hour="YYYY:MM:DD hh:mm:ss"
+        android:format12Hour="@string/hh_mm_ss"
         android:textAlignment="center"
         android:textColor="#FF2121"
         android:textSize="25sp"

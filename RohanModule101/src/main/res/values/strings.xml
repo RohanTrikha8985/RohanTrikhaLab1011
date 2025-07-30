@@ -95,7 +95,7 @@
     <string name="ad_successfully_loaded">Ad successfully loaded!</string>
     <string name="rohan_trikha">"Rohan Trikha + "</string>
     <string name="ad_failed_to_load">Ad failed to load</string>
-    <string name="hh_mm_ss">hh:mm:ss</string>
+    <string name="hh_mm_ss">h:mm A</string>
     <string name="yyyy_mm_dd">yyyy-MM-dd</string>
     <string name="location_permission_denied">Location permission denied</string>
     <string name="notification_permission_denied">Notification permission denied</string>
