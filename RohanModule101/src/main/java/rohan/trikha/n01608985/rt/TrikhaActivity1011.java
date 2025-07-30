@@ -36,8 +36,8 @@ public class TrikhaActivity1011 extends AppCompatActivity {
         splashScreen = SplashScreen.installSplashScreen(this);
         setContentView(R.layout.activity_main);
 
-        // Keep splash screen visible for 500ms
-        final long splashDuration = 500;
+        // Keep splash screen visible for 5000ms
+        final long splashDuration = 5000;
         long startTime = System.currentTimeMillis();
         splashScreen.setKeepOnScreenCondition(() ->
                 System.currentTimeMillis() - startTime < splashDuration
